@@ -1,0 +1,21 @@
+# Dependency-free build — no bundler, no install step.
+
+# local environment (API keys)
+.env
+.env.local
+.env.*.local
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# editor
+.vscode/
+.idea/
+
+# logs
+*.log
+
+# stray installs (this project has no dependencies)
+node_modules/

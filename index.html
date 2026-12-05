@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kankoor Exam Assistant</title>
+    <meta
+      name="description"
+      content="An AI study assistant for Afghan Kankoor candidates: summarise lessons, build flashcards and practise exam-style questions."
+    />
+    <meta name="theme-color" content="#0f6b5c" />
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <div class="app">
+      <aside class="rail">
+        <a class="brand" href="#/">
+          <span class="brand-mark" aria-hidden="true">ک</span>
+          <span class="brand-text">
+            <strong>Kankoor</strong>
+            <small>Exam Assistant</small>
+          </span>
+        </a>
+
+        <nav class="nav" id="nav" aria-label="Main">
+          <a href="#/" data-route="/"><span>Dashboard</span><small>Today's plan</small></a>
+          <a href="#/tutor" data-route="/tutor"><span>Tutor</span><small>Ask anything</small></a>
+          <a href="#/summarize" data-route="/summarize"><span>Summarise</span><small>Condense a lesson</small></a>
+          <a href="#/flashcards" data-route="/flashcards"><span>Flashcards</span><small>Memorise</small></a>
+          <a href="#/practice" data-route="/practice"><span>Practice</span><small>Test yourself</small></a>
+        </nav>
+
+        <p class="rail-foot">
+          Built for Afghan grade 12 students preparing for Kankoor. Study support only — always check
+          against your textbook.
+        </p>
+      </aside>
+
+      <div class="mobile-top">
+        <a class="brand" href="#/">
+          <span class="brand-mark" aria-hidden="true">ک</span>
+          <span class="brand-text">
+            <strong>Kankoor Exam Assistant</strong>
+            <small>Prepare smarter</small>
+          </span>
+        </a>
+        <nav class="pills" id="pills" aria-label="Main">
+          <a href="#/" data-route="/">Dashboard</a>
+          <a href="#/tutor" data-route="/tutor">Tutor</a>
+          <a href="#/summarize" data-route="/summarize">Summarise</a>
+          <a href="#/flashcards" data-route="/flashcards">Flashcards</a>
+          <a href="#/practice" data-route="/practice">Practice</a>
+        </nav>
+      </div>
+
+      <main id="view" class="view" tabindex="-1"></main>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="assets/app.js"></script>
+  </body>
+</html>
