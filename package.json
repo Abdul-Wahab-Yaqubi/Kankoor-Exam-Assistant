@@ -1,0 +1,10 @@
+{
+  "name": "kankoor-exam-assistant",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Study assistant for Afghan Kankoor candidates — summaries, flashcards, exam practice.",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}

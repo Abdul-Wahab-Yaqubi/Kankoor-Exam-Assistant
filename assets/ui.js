@@ -101,12 +101,3 @@ export function firstLine(text, max = 120) {
   const clean = String(text || "").replace(/\s+/g, " ").trim();
   return clean.length > max ? clean.slice(0, max - 1) + "…" : clean;
 }
-
-export function courseOptions(subjects, selected) {
-  return subjects
-    .map(
-      (s) =>
-        `<option value="${s.id}"${s.id === selected ? " selected" : ""}>${esc(s.name)}</option>`,
-    )
-    .join("");
-}

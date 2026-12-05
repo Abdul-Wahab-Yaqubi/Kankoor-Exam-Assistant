@@ -10,7 +10,9 @@ export const KEYS = {
 };
 
 export const state = {
-  profile: { name: "", fieldId: "", examDate: "", language: "english" },
+  // theme: "" follows the operating system; "light"/"dark" are explicit.
+  // lang: interface language — "en", "fa" (Dari) or "ps" (Pashto).
+  profile: { name: "", fieldId: "", examDate: "", theme: "", lang: "en" },
   cards: [],
   progress: {},
   chat: [],
